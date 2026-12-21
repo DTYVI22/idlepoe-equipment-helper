@@ -1,0 +1,9 @@
+{
+  "name": "idlepoe-equipment-helper",
+  "version": "2.20.3",
+  "private": true,
+  "description": "IdlePOE 装备与地图助手油猴脚本",
+  "scripts": {
+    "test": "node tests/test-maven-fix.mjs"
+  }
+}
